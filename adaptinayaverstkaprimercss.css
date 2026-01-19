@@ -1,0 +1,35 @@
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header, .footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Контейнер */
+.container {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+}
+
+/* Карточки */
+.card {
+    flex: 1;
+    background: #f0f0f0;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* 📱 Мобильная версия */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
